@@ -1,0 +1,24 @@
+
+:root {
+  --mainColor: #053024;
+    --subColor: #fdc97d;
+    --textColor: #333333;
+    --hover: #d0a73c;
+    --price: #d31100;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif , var(--font-sans);
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
